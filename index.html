@@ -1,0 +1,1201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#0a0f1f">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="mobile-web-app-capable" content="yes">
+<title>Sankalp — Daily Planner</title>
+<style>
+  html, body{ margin:0; padding:0; width:100%; }
+  :root{
+    --bg-deep:#0a0f1f;
+    --bg-panel:#121a35;
+    --bg-card:#161f42;
+    --paper:#f4ecd8;
+    --amber:#f2ab3d;
+    --amber2:#ffcf7a;
+    --amber-soft:#f2ab3d2b;
+    --teal:#3fcaa8;
+    --red:#e26a53;
+    --ink:#eae6da;
+    --ink-dim:#8f9ab8;
+    --border:#26325a;
+    --font-display: 'Georgia', 'Iowan Old Style', 'Noto Serif', serif;
+    --font-body: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:
+      radial-gradient(ellipse 500px 300px at 10% -5%, #1b2a55 0%, transparent 55%),
+      radial-gradient(ellipse 400px 400px at 110% 100%, #172550 0%, transparent 45%),
+      var(--bg-deep);
+    color:var(--ink);
+    font-family:var(--font-body);
+    min-height:100vh;
+    min-height:100dvh;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .app{
+    max-width:480px;
+    margin:0 auto;
+    min-height:100vh;
+    min-height:100dvh;
+    display:flex;
+    flex-direction:column;
+    padding-bottom:80px;
+    position:relative;
+  }
+  .app-header{
+    padding:22px 20px 18px;
+    position:relative;
+    overflow:hidden;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:14px;
+    border-bottom:1px solid var(--border);
+  }
+  .app-header::after{
+    content:"";
+    position:absolute;
+    right:-50px; top:-60px;
+    width:180px; height:180px;
+    background:radial-gradient(circle, var(--amber-soft), transparent 70%);
+    pointer-events:none;
+  }
+  .brand-mark{
+    font-family:var(--font-display);
+    font-size:26px;
+    font-weight:700;
+    color:var(--amber2);
+    letter-spacing:0.4px;
+  }
+  .brand-sub{
+    font-size:10.5px;
+    color:var(--ink-dim);
+    letter-spacing:2px;
+    text-transform:uppercase;
+    margin-top:1px;
+  }
+  .progress-ring-wrap{
+    position:relative;
+    width:52px; height:52px;
+    flex-shrink:0;
+  }
+  .progress-ring-wrap svg{ transform:rotate(-90deg); }
+  .ring-label{
+    position:absolute; inset:0;
+    display:flex; align-items:center; justify-content:center;
+    font-size:11px; font-weight:700; color:var(--amber2);
+  }
+  .ring-caption{ font-size:8.5px; color:var(--ink-dim); text-align:center; margin-top:2px; letter-spacing:.5px;}
+
+  .tab-panel{ display:none; padding:6px 16px 20px; animation:fadeIn .25s ease; }
+  .tab-panel.active{ display:block; }
+  @keyframes fadeIn{ from{opacity:0; transform:translateY(6px);} to{opacity:1; transform:translateY(0);} }
+
+  .section-title{
+    font-family:var(--font-display);
+    font-size:18px;
+    color:var(--paper);
+    margin:18px 0 10px;
+    display:flex;
+    align-items:center;
+    gap:9px;
+  }
+  .section-title .icon-badge{
+    width:26px; height:26px;
+    border-radius:8px;
+    background:var(--amber-soft);
+    display:flex; align-items:center; justify-content:center;
+    flex-shrink:0;
+  }
+  .section-title .icon-badge svg{ width:15px; height:15px; stroke:var(--amber); }
+
+  .card{
+    background:var(--bg-card);
+    border:1px solid var(--border);
+    border-radius:14px;
+    padding:14px;
+    margin-bottom:12px;
+  }
+
+  .balance-card{
+    background:linear-gradient(150deg, #161f42, #1d2c58 60%, #22315e);
+    border:1px solid var(--border);
+    border-radius:18px;
+    padding:22px 20px;
+    margin-top:8px;
+    text-align:center;
+    position:relative;
+    overflow:hidden;
+  }
+  .balance-card::before{
+    content:"";
+    position:absolute; left:-30%; top:-80%;
+    width:220px; height:220px; border-radius:50%;
+    background:radial-gradient(circle, var(--amber-soft), transparent 70%);
+  }
+  .balance-label{ font-size:11.5px; letter-spacing:2px; text-transform:uppercase; color:var(--ink-dim); position:relative;}
+  .balance-amount{ font-family:var(--font-display); font-size:38px; color:var(--paper); margin-top:6px; position:relative;}
+  .balance-sub{ display:flex; justify-content:center; gap:20px; margin-top:14px; font-size:12.5px; position:relative;}
+  .balance-sub span{ display:flex; align-items:center; gap:5px;}
+  .balance-sub span.in{ color:var(--teal); }
+  .balance-sub span.out{ color:var(--red); }
+  .balance-sub svg{ width:12px; height:12px; }
+
+  .row{ display:flex; gap:8px; }
+  input, textarea, select{
+    background:var(--bg-panel);
+    border:1px solid var(--border);
+    color:var(--ink);
+    border-radius:10px;
+    padding:10px 12px;
+    font-size:14.5px;
+    font-family:var(--font-body);
+    outline:none;
+    width:100%;
+  }
+  input:focus, textarea:focus, select:focus{ border-color:var(--amber); }
+  textarea{ resize:vertical; min-height:70px; }
+
+  button{ border:none; cursor:pointer; font-family:var(--font-body); }
+  .btn-primary{
+    background:linear-gradient(135deg, var(--amber2), var(--amber));
+    color:#241505;
+    font-weight:700;
+    padding:10px 16px;
+    border-radius:10px;
+    font-size:14px;
+    white-space:nowrap;
+  }
+  .btn-primary:active{ transform:scale(.97); }
+  .seg{ display:flex; background:var(--bg-panel); border:1px solid var(--border); border-radius:10px; overflow:hidden; margin-bottom:8px;}
+  .seg button{ flex:1; padding:9px; background:transparent; color:var(--ink-dim); font-size:13.5px; font-weight:600;}
+  .seg button.active.income{ background:var(--teal); color:#04241c;}
+  .seg button.active.expense{ background:var(--red); color:#2b0d08;}
+
+  .list-item{ display:flex; align-items:center; gap:10px; padding:11px 4px; border-bottom:1px solid var(--border); }
+  .list-item:last-child{ border-bottom:none; }
+  .checkbox{
+    width:21px; height:21px; border-radius:7px; border:1.5px solid var(--ink-dim); flex-shrink:0;
+    display:flex; align-items:center; justify-content:center; font-size:12px; color:transparent;
+  }
+  .checkbox.done{ background:var(--teal); border-color:var(--teal); color:#04241c; }
+  .item-text{ flex:1; font-size:14.5px; }
+  .item-text.done{ text-decoration:line-through; color:var(--ink-dim); }
+  .del-btn{ color:var(--red); font-size:17px; opacity:.75; background:none; padding:2px 6px; }
+
+  .money-entry{ display:flex; justify-content:space-between; align-items:center; padding:10px 4px; border-bottom:1px solid var(--border); }
+  .money-entry:last-child{ border-bottom:none; }
+  .me-name{ font-weight:600; font-size:14px; }
+  .me-date{ font-size:11.5px; color:var(--ink-dim); }
+  .me-amt{ font-family:var(--font-display); font-size:16px; }
+  .me-amt.in{ color:var(--teal); }
+  .me-amt.out{ color:var(--red); }
+
+  .empty{ text-align:center; color:var(--ink-dim); font-size:13px; padding:22px 10px; font-style:italic; }
+
+  .reminder-card{ display:flex; align-items:center; gap:12px; padding:12px; border-bottom:1px solid var(--border); }
+  .reminder-card:last-child{ border-bottom:none; }
+  .rem-days{ background:var(--amber-soft); color:var(--amber); border-radius:10px; padding:6px 8px; text-align:center; min-width:56px; font-size:10.5px; font-weight:700; flex-shrink:0; }
+  .rem-days b{ display:block; font-size:16px; }
+  .rem-title{ font-weight:600; font-size:14.5px; }
+  .rem-date{ font-size:11.5px; color:var(--ink-dim); }
+
+  .notes-area{ min-height:220px; font-size:15px; line-height:1.5; }
+  .save-hint{ font-size:11.5px; color:var(--ink-dim); margin-top:6px; text-align:right; }
+
+  .ai-msg{ padding:11px 13px; border-radius:12px; margin-bottom:10px; font-size:14px; line-height:1.5; white-space:pre-wrap; }
+  .ai-msg.user{ background:var(--amber-soft); color:var(--paper); margin-left:30px; border-top-right-radius:2px;}
+  .ai-msg.bot{ background:var(--bg-panel); border:1px solid var(--border); margin-right:14px; border-top-left-radius:2px;}
+  .ai-chat{ display:flex; flex-direction:column; margin-bottom:10px; max-height:380px; overflow-y:auto;}
+  .typing{ color:var(--ink-dim); font-style:italic; font-size:13px; }
+
+  .bottom-nav{
+    position:fixed; bottom:0; left:50%; transform:translateX(-50%);
+    width:100%; max-width:480px;
+    background:#0d1530ee;
+    backdrop-filter:blur(8px);
+    border-top:1px solid var(--border);
+    display:flex;
+    z-index:20;
+  }
+  .nav-btn{
+    flex:1; background:none; border:none; color:var(--ink-dim);
+    display:flex; flex-direction:column; align-items:center; gap:4px;
+    padding:10px 2px 11px; font-size:9.5px; letter-spacing:.3px;
+  }
+  .nav-btn svg{ width:19px; height:19px; stroke:var(--ink-dim); fill:none; stroke-width:1.8; }
+  .nav-btn.active{ color:var(--amber); }
+  .nav-btn.active svg{ stroke:var(--amber); }
+
+  .freq-tag{ font-size:10px; color:var(--ink-dim); border:1px solid var(--border); border-radius:6px; padding:2px 6px; }
+
+  .sub-panel{ display:none; }
+  .sub-panel.active{ display:block; }
+
+  .ledger-chips{ display:flex; flex-wrap:wrap; gap:8px; }
+  .ledger-chip{
+    display:flex; align-items:center; gap:6px;
+    background:var(--bg-panel); border:1px solid var(--border);
+    border-radius:999px; padding:7px 12px; font-size:13px; cursor:pointer;
+  }
+  .ledger-chip.active{ background:var(--amber-soft); border-color:var(--amber); color:var(--amber2); }
+  .ledger-chip .chip-x{ color:var(--red); font-size:13px; opacity:.8; margin-left:2px;}
+
+  .ledger-balance-card{
+    background:linear-gradient(150deg, #161f42, #1d2c58 60%, #22315e);
+    border:1px solid var(--border); border-radius:16px; padding:16px 18px; margin:12px 0;
+    display:flex; justify-content:space-between; align-items:center;
+  }
+  .ledger-balance-card .lb-name{ font-family:var(--font-display); font-size:17px; color:var(--paper); }
+  .ledger-balance-card .lb-status{ font-size:11px; color:var(--ink-dim); margin-top:3px; }
+  .ledger-balance-card .lb-amt{ font-family:var(--font-display); font-size:22px; }
+  .lb-amt.due{ color:var(--red); }
+  .lb-amt.clear{ color:var(--teal); }
+  .lb-amt.advance{ color:var(--teal); }
+
+  .quick-toggle{ display:flex; gap:8px; margin-bottom:8px; }
+  .quick-toggle button{
+    flex:1; padding:9px 4px; border-radius:10px; font-size:13px; font-weight:600;
+    background:var(--bg-panel); border:1px solid var(--border); color:var(--ink-dim);
+  }
+  .quick-toggle button.active.due-type{ background:var(--red); color:#2b0d08; border-color:var(--red); }
+  .quick-toggle button.active.paid-type{ background:var(--teal); color:#04241c; border-color:var(--teal); }
+  .quick-toggle button.active.mode-type{ background:var(--amber); color:#241505; border-color:var(--amber); }
+
+  .ledger-entry{ display:flex; justify-content:space-between; align-items:center; padding:10px 4px; border-bottom:1px solid var(--border); }
+  .ledger-entry:last-child{ border-bottom:none; }
+  .le-mode{ font-size:10px; color:var(--ink-dim); border:1px solid var(--border); border-radius:6px; padding:1px 6px; margin-left:6px;}
+
+  .rem-badge{ font-size:9.5px; color:var(--ink-dim); border:1px solid var(--border); border-radius:6px; padding:1px 6px; margin-top:3px; display:inline-block; }
+  .rem-action{
+    background:none; border:1px solid var(--border); color:var(--ink-dim);
+    font-size:11px; padding:5px 9px; border-radius:8px; white-space:nowrap;
+  }
+  .rem-action.reopen{ color:var(--teal); border-color:var(--teal); }
+
+  .export-row{ display:flex; gap:8px; margin-top:12px; }
+  .btn-secondary{
+    flex:1; display:flex; align-items:center; justify-content:center; gap:6px;
+    background:transparent; border:1px solid var(--amber); color:var(--amber2);
+    padding:10px 12px; border-radius:10px; font-size:13.5px; font-weight:600;
+  }
+  .btn-secondary svg{ width:15px; height:15px; }
+  .btn-secondary:active{ transform:scale(.97); }
+
+  #printArea{ display:none; }
+  @media print{
+    body *{ visibility:hidden; }
+    #printArea, #printArea *{ visibility:visible; }
+    #printArea{
+      display:block; position:absolute; left:0; top:0; width:100%;
+      color:#111; background:#fff; padding:24px; font-family:Arial, sans-serif;
+    }
+    #printArea h2{ font-family:Georgia, serif; margin:0 0 4px; }
+    #printArea .meta{ font-size:12px; color:#555; margin-bottom:14px; }
+    #printArea table{ width:100%; border-collapse:collapse; font-size:12.5px; }
+    #printArea th, #printArea td{ border:1px solid #ccc; padding:6px 8px; text-align:left; }
+    #printArea th{ background:#f0f0f0; }
+  }
+</style>
+</head>
+<body>
+
+<div class="app">
+  <div class="app-header">
+    <div>
+      <div class="brand-mark">Sankalp</div>
+      <div class="brand-sub">Daily Planner</div>
+    </div>
+    <div style="text-align:center;">
+      <div class="progress-ring-wrap">
+        <svg width="52" height="52" viewBox="0 0 52 52">
+          <circle cx="26" cy="26" r="22" fill="none" stroke="#26325a" stroke-width="4"/>
+          <circle id="ringProgress" cx="26" cy="26" r="22" fill="none" stroke="url(#ringGrad)" stroke-width="4" stroke-linecap="round" stroke-dasharray="138" stroke-dashoffset="138"/>
+          <defs>
+            <linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#ffcf7a"/>
+              <stop offset="100%" stop-color="#f2ab3d"/>
+            </linearGradient>
+          </defs>
+        </svg>
+        <div class="ring-label" id="ringLabel">0/0</div>
+      </div>
+      <div class="ring-caption">TODAY</div>
+    </div>
+  </div>
+
+  <!-- MONEY TAB -->
+  <div class="tab-panel active" id="tab-money">
+
+    <div class="seg" style="margin-top:6px;">
+      <button id="moneySubOverviewBtn" class="active income" onclick="switchMoneySub('overview')">Overview</button>
+      <button id="moneySubLedgerBtn" onclick="switchMoneySub('ledger')">Ledgers</button>
+    </div>
+
+    <div class="sub-panel active" id="moneySubOverview">
+      <div class="balance-card">
+        <div class="balance-label">Current Balance</div>
+        <div class="balance-amount" id="balanceAmt">₹0</div>
+        <div class="balance-sub">
+          <span class="in"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 19V5M5 12l7-7 7 7"/></svg>In: ₹<span id="totalIn">0</span></span>
+          <span class="out"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14M5 12l7 7 7-7"/></svg>Out: ₹<span id="totalOut">0</span></span>
+        </div>
+      </div>
+
+      <div class="section-title"><span class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></span>Add Entry</div>
+      <div class="card">
+        <div class="seg">
+          <button id="segIncome" class="active income" onclick="setMoneyType('income')">Received</button>
+          <button id="segExpense" class="expense" onclick="setMoneyType('expense')">Spent</button>
+        </div>
+        <div class="row" style="margin-bottom:8px;">
+          <input type="number" id="moneyAmount" placeholder="Amount ₹" inputmode="decimal">
+          <input type="date" id="moneyDate">
+        </div>
+        <input type="text" id="moneyName" placeholder="From whom / spent on what (e.g. From Dad, Groceries)" style="margin-bottom:8px;">
+        <input type="text" id="moneyNote" placeholder="Note (optional)" style="margin-bottom:10px;">
+        <button class="btn-primary" style="width:100%;" onclick="addMoneyEntry()">Add Entry</button>
+      </div>
+
+      <div class="section-title"><span class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg></span>History</div>
+      <div class="card" id="moneyList" style="max-height:340px; overflow-y:auto;"></div>
+
+      <div class="export-row">
+        <button class="btn-secondary" onclick="shareText(buildOverviewText(), 'Sankalp Money Report')">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12v7a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7"/><path d="M16 6l-4-4-4 4"/><path d="M12 2v13"/></svg>
+          Share
+        </button>
+        <button class="btn-secondary" onclick="printReport(buildOverviewPrintHTML())">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 14h12v8H6z"/></svg>
+          Save as PDF
+        </button>
+      </div>
+    </div>
+
+    <div class="sub-panel" id="moneySubLedger">
+      <div class="section-title"><span class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span>Your Ledgers</div>
+      <div class="card">
+        <div class="row">
+          <input type="text" id="ledgerNameInput" placeholder="New ledger name (e.g. Milkman, Auditor)">
+          <button class="btn-primary" onclick="addLedger()">Add</button>
+        </div>
+        <div class="ledger-chips" id="ledgerChips" style="margin-top:12px;"></div>
+      </div>
+
+      <div id="ledgerDetail"></div>
+    </div>
+  </div>
+
+  <!-- SHOPPING TAB -->
+  <div class="tab-panel" id="tab-shop">
+    <div class="section-title"><span class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2l1.5 4M18 2l-1.5 4M3.5 6h17l-1.6 9.6a2 2 0 0 1-2 1.4H7.1a2 2 0 0 1-2-1.4L3.5 6z"/><circle cx="9" cy="21" r="1"/><circle cx="15" cy="21" r="1"/></svg></span>Shopping List</div>
+    <div class="card">
+      <div class="row">
+        <input type="text" id="shopInput" placeholder="What to buy from the market...">
+        <button class="btn-primary" onclick="addShopItem()">Add</button>
+      </div>
+    </div>
+    <div class="card" id="shopList"></div>
+  </div>
+
+  <!-- TODO TAB -->
+  <div class="tab-panel" id="tab-todo">
+    <div class="section-title"><span class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></span>To-Do</div>
+    <div class="card">
+      <div class="row">
+        <input type="text" id="todoInput" placeholder="Something you need to do...">
+        <button class="btn-primary" onclick="addTodoItem()">Add</button>
+      </div>
+    </div>
+    <div class="card" id="todoList"></div>
+
+    <div class="section-title"><span class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></span>Note / Message</div>
+    <div class="card">
+      <textarea class="notes-area" id="notesArea" placeholder="Write any note or message here... a reminder to yourself, anything."></textarea>
+      <div class="save-hint" id="notesSaveHint">Auto-saves as you type</div>
+    </div>
+  </div>
+
+  <!-- REMINDER TAB -->
+  <div class="tab-panel" id="tab-remind">
+    <div class="section-title" id="remFormTitle"><span class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a6 6 0 0 0-6 6c0 5-2 6-2 8h16c0-2-2-3-2-8a6 6 0 0 0-6-6z"/><path d="M10 20a2 2 0 0 0 4 0"/></svg></span>Add Reminder</div>
+    <div class="card">
+      <input type="text" id="remTitle" placeholder="What's it for (e.g. Rahul's Birthday, EMI Date)" style="margin-bottom:8px;">
+      <input type="date" id="remDate" style="margin-bottom:8px;">
+      <select id="remRepeat" onchange="toggleRemEndDate()" style="margin-bottom:8px;">
+        <option value="once">One-time (this date only)</option>
+        <option value="monthly">Every month (e.g. EMI) — until closed</option>
+        <option value="yearly">Every year (e.g. Birthday)</option>
+      </select>
+      <div id="remEndDateWrap" style="display:none; margin-bottom:10px;">
+        <input type="date" id="remEndDate">
+        <div class="save-hint" style="text-align:left; margin-top:4px;">If you know when it ends (e.g. last EMI), set it here — optional. Leave blank and close it manually later.</div>
+      </div>
+      <div class="row">
+        <button class="btn-primary" style="flex:1; margin-top:2px;" id="reminderSubmitBtn" onclick="addReminder()">Set Reminder</button>
+        <button class="rem-action" id="remCancelBtn" style="display:none;" onclick="cancelEditReminder()">Cancel</button>
+      </div>
+    </div>
+    <div class="section-title"><span class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 8v5l3 3"/><circle cx="12" cy="12" r="9"/></svg></span>Upcoming</div>
+    <div class="card" id="remList"></div>
+    <div class="section-title" id="remClosedTitle" style="display:none;"><span class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg></span>Closed</div>
+    <div class="card" id="remClosedList" style="display:none;"></div>
+  </div>
+
+  <!-- RESPONSIBILITY TAB -->
+  <div class="tab-panel" id="tab-resp">
+    <div class="section-title"><span class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 2l4 4-4 4"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><path d="M7 22l-4-4 4-4"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg></span>Responsibilities</div>
+    <div class="card">
+      <div class="row">
+        <input type="text" id="respInput" placeholder="e.g. Buy vegetables, Refill cylinder">
+        <select id="respFreq" style="max-width:110px;">
+          <option value="Monthly">Monthly</option>
+          <option value="Weekly">Weekly</option>
+          <option value="Daily">Daily</option>
+          <option value="One-time">One-time</option>
+        </select>
+      </div>
+      <button class="btn-primary" style="width:100%; margin-top:8px;" onclick="addResp()">Add Responsibility</button>
+    </div>
+    <div class="card" id="respList"></div>
+  </div>
+
+  <!-- AI TAB -->
+  <div class="tab-panel" id="tab-ai">
+    <div class="section-title"><span class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l1.6 4.2L18 8l-4.4 1.8L12 14l-1.6-4.2L6 8l4.4-1.8L12 2z"/><path d="M19 15l.8 2.1L22 18l-2.2.9L19 21l-.8-2.1L16 18l2.2-.9L19 15z"/></svg></span>AI Guide</div>
+    <div class="card" style="min-height:300px; display:flex; flex-direction:column;">
+      <div class="ai-chat" id="aiChat">
+        <div class="ai-msg bot">Hi! I'm your study time-management guide. Tell me about today's schedule, a confusion, or where time's getting wasted — I'll help you plan around it. I can also look at your pending tasks, responsibilities, and reminders to give more useful advice.</div>
+      </div>
+      <div class="row">
+        <input type="text" id="aiInput" placeholder="Type your question or situation...">
+        <button class="btn-primary" onclick="sendAiMsg()">Send</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="bottom-nav">
+    <button class="nav-btn active" data-tab="money" onclick="switchTab('money')">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M9 10c0-1.5 1.3-2 3-2s3 .8 3 2-1.3 1.7-3 2-3 .8-3 2 1.3 2 3 2 3-.5 3-2"/></svg>Money
+    </button>
+    <button class="nav-btn" data-tab="shop" onclick="switchTab('shop')">
+      <svg viewBox="0 0 24 24"><path d="M3.5 6h17l-1.6 9.6a2 2 0 0 1-2 1.4H7.1a2 2 0 0 1-2-1.4L3.5 6z"/><circle cx="9" cy="21" r="1"/><circle cx="15" cy="21" r="1"/></svg>List
+    </button>
+    <button class="nav-btn" data-tab="todo" onclick="switchTab('todo')">
+      <svg viewBox="0 0 24 24"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>To-Do
+    </button>
+    <button class="nav-btn" data-tab="remind" onclick="switchTab('remind')">
+      <svg viewBox="0 0 24 24"><path d="M12 2a6 6 0 0 0-6 6c0 5-2 6-2 8h16c0-2-2-3-2-8a6 6 0 0 0-6-6z"/><path d="M10 20a2 2 0 0 0 4 0"/></svg>Remind
+    </button>
+    <button class="nav-btn" data-tab="resp" onclick="switchTab('resp')">
+      <svg viewBox="0 0 24 24"><path d="M17 2l4 4-4 4"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><path d="M7 22l-4-4 4-4"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg>Tasks
+    </button>
+    <button class="nav-btn" data-tab="ai" onclick="switchTab('ai')">
+      <svg viewBox="0 0 24 24"><path d="M12 2l1.6 4.2L18 8l-4.4 1.8L12 14l-1.6-4.2L6 8l4.4-1.8L12 2z"/><path d="M19 15l.8 2.1L22 18l-2.2.9L19 21l-.8-2.1L16 18l2.2-.9L19 15z"/></svg>AI
+    </button>
+  </div>
+</div>
+
+<div id="printArea"></div>
+
+<script>
+// Uses Claude's built-in persistent storage when available (opened inside claude.ai).
+// Falls back to the browser's local storage when opened as a standalone file on your phone,
+// so your data still saves either way.
+const storageAdapter = (typeof window.storage !== 'undefined' && window.storage) ? window.storage : {
+  async get(key){
+    const v = localStorage.getItem(key);
+    if(v===null) throw new Error('key not found');
+    return {key, value:v};
+  },
+  async set(key, value){ localStorage.setItem(key, value); return {key, value}; },
+  async delete(key){ localStorage.removeItem(key); return {key, deleted:true}; },
+  async list(prefix){ return {keys:Object.keys(localStorage).filter(k=> !prefix || k.startsWith(prefix))}; }
+};
+
+let state = {
+  money: [], shop: [], todo: [], notes: "", reminders: [], resp: [], ledgers: []
+};
+let moneyType = 'income';
+let notesSaveTimer = null;
+let activeLedgerId = null;
+let ledgerEntryType = 'due';
+let ledgerEntryMode = 'Cash';
+let editingReminderId = null;
+
+function uid(){ return Date.now().toString(36)+Math.random().toString(36).slice(2,7); }
+
+async function loadAll(){
+  const keys = ['sankalp-money','sankalp-shop','sankalp-todo','sankalp-notes','sankalp-reminders','sankalp-resp','sankalp-ledgers'];
+  const results = await Promise.allSettled(keys.map(k => storageAdapter.get(k, false)));
+  try{ state.money = results[0].status==='fulfilled' && results[0].value ? JSON.parse(results[0].value.value) : []; }catch(e){ state.money=[]; }
+  try{ state.shop = results[1].status==='fulfilled' && results[1].value ? JSON.parse(results[1].value.value) : []; }catch(e){ state.shop=[]; }
+  try{ state.todo = results[2].status==='fulfilled' && results[2].value ? JSON.parse(results[2].value.value) : []; }catch(e){ state.todo=[]; }
+  try{ state.notes = results[3].status==='fulfilled' && results[3].value ? results[3].value.value : ""; }catch(e){ state.notes=""; }
+  try{ state.reminders = results[4].status==='fulfilled' && results[4].value ? JSON.parse(results[4].value.value) : []; }catch(e){ state.reminders=[]; }
+  try{ state.resp = results[5].status==='fulfilled' && results[5].value ? JSON.parse(results[5].value.value) : []; }catch(e){ state.resp=[]; }
+  try{ state.ledgers = results[6].status==='fulfilled' && results[6].value ? JSON.parse(results[6].value.value) : []; }catch(e){ state.ledgers=[]; }
+
+  document.getElementById('notesArea').value = state.notes;
+  renderMoney(); renderShop(); renderTodo(); renderReminders(); renderResp(); renderLedgerChips();
+}
+
+async function persist(key, value){
+  try{ await storageAdapter.set(key, value, false); }catch(e){ console.error('storage fail', key, e); }
+}
+
+// ---------- TABS ----------
+function switchTab(name){
+  document.querySelectorAll('.tab-panel').forEach(p=>p.classList.remove('active'));
+  document.getElementById('tab-'+name).classList.add('active');
+  document.querySelectorAll('.nav-btn').forEach(b=>b.classList.remove('active'));
+  document.querySelector('.nav-btn[data-tab="'+name+'"]').classList.add('active');
+}
+
+function switchMoneySub(name){
+  document.getElementById('moneySubOverview').classList.toggle('active', name==='overview');
+  document.getElementById('moneySubLedger').classList.toggle('active', name==='ledger');
+  document.getElementById('moneySubOverviewBtn').classList.toggle('active', name==='overview');
+  document.getElementById('moneySubLedgerBtn').classList.toggle('active', name==='ledger');
+}
+
+// ---------- PROGRESS RING ----------
+function updateRing(){
+  const total = state.todo.length;
+  const done = state.todo.filter(t=>t.done).length;
+  document.getElementById('ringLabel').textContent = done+'/'+total;
+  const circumference = 138;
+  const pct = total? done/total : 0;
+  const offset = circumference - (circumference*pct);
+  document.getElementById('ringProgress').style.strokeDashoffset = offset;
+}
+
+// ---------- MONEY ----------
+function setMoneyType(t){
+  moneyType = t;
+  document.getElementById('segIncome').classList.toggle('active', t==='income');
+  document.getElementById('segExpense').classList.toggle('active', t==='expense');
+}
+function addMoneyEntry(){
+  const amt = parseFloat(document.getElementById('moneyAmount').value);
+  const date = document.getElementById('moneyDate').value || new Date().toISOString().slice(0,10);
+  const name = document.getElementById('moneyName').value.trim();
+  const note = document.getElementById('moneyNote').value.trim();
+  if(!amt || amt<=0){ alert('Please enter an amount'); return; }
+  state.money.unshift({id:uid(), type:moneyType, amount:amt, date, name, note});
+  state.money.sort((a,b)=> new Date(b.date)-new Date(a.date));
+  persist('sankalp-money', JSON.stringify(state.money));
+  document.getElementById('moneyAmount').value='';
+  document.getElementById('moneyName').value='';
+  document.getElementById('moneyNote').value='';
+  renderMoney();
+}
+function delMoney(id){
+  state.money = state.money.filter(m=>m.id!==id);
+  persist('sankalp-money', JSON.stringify(state.money));
+  renderMoney();
+}
+function renderMoney(){
+  let totalIn=0, totalOut=0;
+  state.money.forEach(m=> m.type==='income' ? totalIn+=m.amount : totalOut+=m.amount);
+  document.getElementById('totalIn').textContent = totalIn.toLocaleString('en-IN');
+  document.getElementById('totalOut').textContent = totalOut.toLocaleString('en-IN');
+  document.getElementById('balanceAmt').textContent = '₹'+(totalIn-totalOut).toLocaleString('en-IN');
+
+  const list = document.getElementById('moneyList');
+  if(state.money.length===0){ list.innerHTML='<div class="empty">No entries yet. Add one above.</div>'; return; }
+  list.innerHTML = state.money.map(m=>`
+    <div class="money-entry">
+      <div>
+        <div class="me-name">${escapeHtml(m.name || (m.type==='income'?'Income':'Expense'))}</div>
+        <div class="me-date">${formatDate(m.date)}${m.note? ' • '+escapeHtml(m.note):''}</div>
+      </div>
+      <div style="display:flex; align-items:center; gap:8px;">
+        <div class="me-amt ${m.type==='income'?'in':'out'}">${m.type==='income'?'+':'-'}₹${Number(m.amount).toLocaleString('en-IN')}</div>
+        <button class="del-btn" onclick="delMoney('${m.id}')">✕</button>
+      </div>
+    </div>`).join('');
+}
+
+// ---------- LEDGERS ----------
+function addLedger(){
+  const inp = document.getElementById('ledgerNameInput');
+  const name = inp.value.trim();
+  if(!name) return;
+  const ledger = {id:uid(), name, entries:[], lastActivity: Date.now()};
+  state.ledgers.push(ledger);
+  persist('sankalp-ledgers', JSON.stringify(state.ledgers));
+  inp.value='';
+  activeLedgerId = ledger.id;
+  renderLedgerChips();
+  renderLedgerDetail();
+}
+function delLedger(id){
+  if(!confirm('Delete this ledger and all its entries? This can\'t be undone.')) return;
+  state.ledgers = state.ledgers.filter(l=>l.id!==id);
+  persist('sankalp-ledgers', JSON.stringify(state.ledgers));
+  if(activeLedgerId===id) activeLedgerId = null;
+  renderLedgerChips();
+  renderLedgerDetail();
+}
+function selectLedger(id){
+  activeLedgerId = id;
+  renderLedgerChips();
+  renderLedgerDetail();
+}
+function ledgerBalance(ledger){
+  let due=0, paid=0;
+  ledger.entries.forEach(e=> e.type==='due' ? due+=e.amount : paid+=e.amount);
+  return due-paid;
+}
+function renderLedgerChips(){
+  const wrap = document.getElementById('ledgerChips');
+  if(state.ledgers.length===0){ wrap.innerHTML='<div class="empty" style="padding:8px 2px;">No ledgers yet. Add one above — e.g. Milkman, Auditor, Tuition.</div>'; return; }
+  const sorted = [...state.ledgers].sort((a,b)=> (b.lastActivity||0) - (a.lastActivity||0));
+  wrap.innerHTML = sorted.map(l=>`
+    <div class="ledger-chip ${l.id===activeLedgerId?'active':''}" onclick="selectLedger('${l.id}')">
+      ${escapeHtml(l.name)}
+    </div>`).join('');
+}
+function setLedgerEntryType(t){
+  ledgerEntryType = t;
+  document.getElementById('ledgerTypeDue')?.classList.toggle('active', t==='due');
+  document.getElementById('ledgerTypeDue')?.classList.toggle('due-type', t==='due');
+  document.getElementById('ledgerTypePaid')?.classList.toggle('active', t==='paid');
+  document.getElementById('ledgerTypePaid')?.classList.toggle('paid-type', t==='paid');
+}
+function setLedgerEntryMode(m){
+  ledgerEntryMode = m;
+  document.getElementById('modeCash')?.classList.toggle('active', m==='Cash');
+  document.getElementById('modeCash')?.classList.toggle('mode-type', m==='Cash');
+  document.getElementById('modeUpi')?.classList.toggle('active', m==='UPI');
+  document.getElementById('modeUpi')?.classList.toggle('mode-type', m==='UPI');
+}
+function addLedgerEntry(){
+  const ledger = state.ledgers.find(l=>l.id===activeLedgerId);
+  if(!ledger) return;
+  const amtInput = document.getElementById('ledgerAmount');
+  const amt = parseFloat(amtInput.value);
+  if(!amt || amt<=0){ alert('Please enter an amount'); return; }
+  const note = document.getElementById('ledgerNote').value.trim();
+  ledger.entries.unshift({id:uid(), type:ledgerEntryType, amount:amt, mode:ledgerEntryMode, date:new Date().toISOString().slice(0,10), note});
+  ledger.lastActivity = Date.now();
+  persist('sankalp-ledgers', JSON.stringify(state.ledgers));
+  amtInput.value=''; document.getElementById('ledgerNote').value='';
+  renderLedgerChips();
+  renderLedgerDetail();
+}
+function delLedgerEntry(entryId){
+  const ledger = state.ledgers.find(l=>l.id===activeLedgerId);
+  if(!ledger) return;
+  ledger.entries = ledger.entries.filter(e=>e.id!==entryId);
+  persist('sankalp-ledgers', JSON.stringify(state.ledgers));
+  renderLedgerChips();
+  renderLedgerDetail();
+}
+function renderLedgerDetail(){
+  const wrap = document.getElementById('ledgerDetail');
+  const ledger = state.ledgers.find(l=>l.id===activeLedgerId);
+  if(!ledger){ wrap.innerHTML=''; return; }
+  const bal = ledgerBalance(ledger);
+  let balHtml, statusLabel;
+  if(bal>0){ balHtml = `<span class="lb-amt due">₹${bal.toLocaleString('en-IN')}</span>`; statusLabel='Pending — you owe this'; }
+  else if(bal<0){ balHtml = `<span class="lb-amt advance">₹${Math.abs(bal).toLocaleString('en-IN')}</span>`; statusLabel='You have paid in advance'; }
+  else{ balHtml = `<span class="lb-amt clear">All clear</span>`; statusLabel='Nothing pending'; }
+
+  wrap.innerHTML = `
+    <div class="ledger-balance-card">
+      <div>
+        <div class="lb-name">${escapeHtml(ledger.name)}</div>
+        <div class="lb-status">${statusLabel}</div>
+      </div>
+      ${balHtml}
+    </div>
+    <div style="display:flex; justify-content:flex-end; margin:-6px 0 12px;">
+      <button class="rem-action" onclick="delLedger('${ledger.id}')">Remove this ledger</button>
+    </div>
+
+    <div class="card">
+      <div class="quick-toggle">
+        <button id="ledgerTypeDue" class="active due-type" onclick="setLedgerEntryType('due')">Due Added</button>
+        <button id="ledgerTypePaid" class="paid-type" onclick="setLedgerEntryType('paid')">Paid</button>
+      </div>
+      <div class="quick-toggle">
+        <button id="modeCash" class="active mode-type" onclick="setLedgerEntryMode('Cash')">Cash</button>
+        <button id="modeUpi" class="mode-type" onclick="setLedgerEntryMode('UPI')">UPI</button>
+      </div>
+      <div class="row" style="margin-bottom:8px;">
+        <input type="number" id="ledgerAmount" placeholder="Amount ₹" inputmode="decimal">
+      </div>
+      <input type="text" id="ledgerNote" placeholder="Note (optional)" style="margin-bottom:10px;">
+      <button class="btn-primary" style="width:100%;" onclick="addLedgerEntry()">Add to ${escapeHtml(ledger.name)}</button>
+    </div>
+
+    <div class="card" style="max-height:300px; overflow-y:auto;">
+      ${ledger.entries.length===0 ? '<div class="empty">No entries yet in this ledger.</div>' : ledger.entries.map(e=>`
+        <div class="ledger-entry">
+          <div>
+            <div class="me-name">${e.type==='due'?'Due added':'Paid'}<span class="le-mode">${e.mode}</span></div>
+            <div class="me-date">${formatDate(e.date)}${e.note? ' • '+escapeHtml(e.note):''}</div>
+          </div>
+          <div style="display:flex; align-items:center; gap:8px;">
+            <div class="me-amt ${e.type==='due'?'out':'in'}">${e.type==='due'?'+':'-'}₹${Number(e.amount).toLocaleString('en-IN')}</div>
+            <button class="del-btn" onclick="delLedgerEntry('${e.id}')">✕</button>
+          </div>
+        </div>`).join('')}
+    </div>
+
+    <div class="export-row">
+      <button class="btn-secondary" onclick="shareLedgerReport('${ledger.id}')">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12v7a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7"/><path d="M16 6l-4-4-4 4"/><path d="M12 2v13"/></svg>
+        Share
+      </button>
+      <button class="btn-secondary" onclick="printLedgerReport('${ledger.id}')">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 14h12v8H6z"/></svg>
+        Save as PDF
+      </button>
+    </div>
+  `;
+  // reset entry-type/mode selection defaults each render
+  ledgerEntryType = 'due';
+  ledgerEntryMode = 'Cash';
+}
+
+// ---------- EXPORT / SHARE ----------
+function todayStr(){
+  return new Date().toLocaleDateString('en-IN', {day:'2-digit', month:'short', year:'numeric'});
+}
+function buildOverviewText(){
+  let totalIn=0, totalOut=0;
+  state.money.forEach(m=> m.type==='income' ? totalIn+=m.amount : totalOut+=m.amount);
+  const lines = [
+    'Sankalp — Money Report',
+    'Generated: '+todayStr(),
+    '',
+    'Total In: ₹'+totalIn.toLocaleString('en-IN'),
+    'Total Out: ₹'+totalOut.toLocaleString('en-IN'),
+    'Balance: ₹'+(totalIn-totalOut).toLocaleString('en-IN'),
+    '',
+    'Transactions:'
+  ];
+  if(state.money.length===0) lines.push('(none yet)');
+  state.money.forEach(m=>{
+    lines.push(formatDate(m.date)+' — '+(m.name||(m.type==='income'?'Income':'Expense'))+' — '+(m.type==='income'?'+':'-')+'₹'+Number(m.amount).toLocaleString('en-IN')+(m.note?' ('+m.note+')':''));
+  });
+  return lines.join('\n');
+}
+function buildOverviewPrintHTML(){
+  let totalIn=0, totalOut=0;
+  state.money.forEach(m=> m.type==='income' ? totalIn+=m.amount : totalOut+=m.amount);
+  const rows = state.money.length===0
+    ? '<tr><td colspan="4">No transactions yet</td></tr>'
+    : state.money.map(m=>`<tr>
+        <td>${formatDate(m.date)}</td>
+        <td>${escapeHtml(m.name || (m.type==='income'?'Income':'Expense'))}</td>
+        <td>${m.type==='income'?'Received':'Spent'}</td>
+        <td>${m.type==='income'?'+':'-'}₹${Number(m.amount).toLocaleString('en-IN')}</td>
+      </tr>`).join('');
+  return `
+    <h2>Sankalp — Money Report</h2>
+    <div class="meta">Generated: ${todayStr()} &nbsp;|&nbsp; Total In: ₹${totalIn.toLocaleString('en-IN')} &nbsp;|&nbsp; Total Out: ₹${totalOut.toLocaleString('en-IN')} &nbsp;|&nbsp; Balance: ₹${(totalIn-totalOut).toLocaleString('en-IN')}</div>
+    <table>
+      <thead><tr><th>Date</th><th>Name</th><th>Type</th><th>Amount</th></tr></thead>
+      <tbody>${rows}</tbody>
+    </table>`;
+}
+function buildLedgerText(ledger){
+  const bal = ledgerBalance(ledger);
+  const status = bal>0? 'Pending: ₹'+bal.toLocaleString('en-IN') : bal<0? 'Advance paid: ₹'+Math.abs(bal).toLocaleString('en-IN') : 'All clear';
+  const lines = [
+    'Sankalp — '+ledger.name+' Ledger',
+    'Generated: '+todayStr(),
+    'Status: '+status,
+    '',
+    'Entries:'
+  ];
+  if(ledger.entries.length===0) lines.push('(none yet)');
+  ledger.entries.forEach(e=>{
+    lines.push(formatDate(e.date)+' — '+(e.type==='due'?'Due added':'Paid')+' ('+e.mode+') — '+(e.type==='due'?'+':'-')+'₹'+Number(e.amount).toLocaleString('en-IN')+(e.note?' ('+e.note+')':''));
+  });
+  return lines.join('\n');
+}
+function buildLedgerPrintHTML(ledger){
+  const bal = ledgerBalance(ledger);
+  const status = bal>0? 'Pending: ₹'+bal.toLocaleString('en-IN') : bal<0? 'Advance paid: ₹'+Math.abs(bal).toLocaleString('en-IN') : 'All clear';
+  const rows = ledger.entries.length===0
+    ? '<tr><td colspan="5">No entries yet</td></tr>'
+    : ledger.entries.map(e=>`<tr>
+        <td>${formatDate(e.date)}</td>
+        <td>${e.type==='due'?'Due added':'Paid'}</td>
+        <td>${e.mode}</td>
+        <td>${escapeHtml(e.note||'')}</td>
+        <td>${e.type==='due'?'+':'-'}₹${Number(e.amount).toLocaleString('en-IN')}</td>
+      </tr>`).join('');
+  return `
+    <h2>Sankalp — ${escapeHtml(ledger.name)} Ledger</h2>
+    <div class="meta">Generated: ${todayStr()} &nbsp;|&nbsp; Status: ${status}</div>
+    <table>
+      <thead><tr><th>Date</th><th>Type</th><th>Mode</th><th>Note</th><th>Amount</th></tr></thead>
+      <tbody>${rows}</tbody>
+    </table>`;
+}
+async function shareText(text, title){
+  if(navigator.share){
+    try{ await navigator.share({title, text}); return; }
+    catch(e){ if(e.name==='AbortError') return; }
+  }
+  try{
+    await navigator.clipboard.writeText(text);
+    alert('Copied to clipboard! Paste it in WhatsApp or wherever you want to send it.');
+  }catch(e){
+    const blob = new Blob([text], {type:'text/plain'});
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a'); a.href=url; a.download='sankalp-report.txt'; a.click();
+    URL.revokeObjectURL(url);
+  }
+}
+function printReport(html){
+  document.getElementById('printArea').innerHTML = html;
+  setTimeout(()=> window.print(), 50);
+}
+function shareLedgerReport(id){
+  const l = state.ledgers.find(x=>x.id===id);
+  if(!l) return;
+  shareText(buildLedgerText(l), 'Sankalp — '+l.name+' Ledger');
+}
+function printLedgerReport(id){
+  const l = state.ledgers.find(x=>x.id===id);
+  if(!l) return;
+  printReport(buildLedgerPrintHTML(l));
+}
+
+// ---------- SHOPPING ----------
+function addShopItem(){
+  const inp = document.getElementById('shopInput');
+  if(!inp.value.trim()) return;
+  state.shop.unshift({id:uid(), text:inp.value.trim(), done:false});
+  persist('sankalp-shop', JSON.stringify(state.shop));
+  inp.value=''; renderShop();
+}
+function toggleShop(id){
+  state.shop = state.shop.map(i=> i.id===id? {...i, done:!i.done}: i);
+  persist('sankalp-shop', JSON.stringify(state.shop));
+  renderShop();
+}
+function delShop(id){
+  state.shop = state.shop.filter(i=>i.id!==id);
+  persist('sankalp-shop', JSON.stringify(state.shop));
+  renderShop();
+}
+function renderShop(){
+  const list = document.getElementById('shopList');
+  if(state.shop.length===0){ list.innerHTML='<div class="empty">Your list is empty. Add what you need from the market.</div>'; return; }
+  list.innerHTML = state.shop.map(i=>`
+    <div class="list-item">
+      <div class="checkbox ${i.done?'done':''}" onclick="toggleShop('${i.id}')">${i.done?'✓':''}</div>
+      <div class="item-text ${i.done?'done':''}">${escapeHtml(i.text)}</div>
+      <button class="del-btn" onclick="delShop('${i.id}')">✕</button>
+    </div>`).join('');
+}
+
+// ---------- TODO ----------
+function addTodoItem(){
+  const inp = document.getElementById('todoInput');
+  if(!inp.value.trim()) return;
+  state.todo.unshift({id:uid(), text:inp.value.trim(), done:false});
+  persist('sankalp-todo', JSON.stringify(state.todo));
+  inp.value=''; renderTodo();
+}
+function toggleTodo(id){
+  state.todo = state.todo.map(i=> i.id===id? {...i, done:!i.done}: i);
+  persist('sankalp-todo', JSON.stringify(state.todo));
+  renderTodo();
+}
+function delTodo(id){
+  state.todo = state.todo.filter(i=>i.id!==id);
+  persist('sankalp-todo', JSON.stringify(state.todo));
+  renderTodo();
+}
+function renderTodo(){
+  const list = document.getElementById('todoList');
+  if(state.todo.length===0){ list.innerHTML='<div class="empty">Nothing on your to-do list. Add something.</div>'; }
+  else{
+    list.innerHTML = state.todo.map(i=>`
+      <div class="list-item">
+        <div class="checkbox ${i.done?'done':''}" onclick="toggleTodo('${i.id}')">${i.done?'✓':''}</div>
+        <div class="item-text ${i.done?'done':''}">${escapeHtml(i.text)}</div>
+        <button class="del-btn" onclick="delTodo('${i.id}')">✕</button>
+      </div>`).join('');
+  }
+  updateRing();
+}
+
+// ---------- NOTES ----------
+document.addEventListener('DOMContentLoaded', ()=>{
+  const notesArea = document.getElementById('notesArea');
+  notesArea.addEventListener('input', ()=>{
+    document.getElementById('notesSaveHint').textContent = 'Saving...';
+    clearTimeout(notesSaveTimer);
+    notesSaveTimer = setTimeout(async ()=>{
+      await persist('sankalp-notes', notesArea.value);
+      document.getElementById('notesSaveHint').textContent = 'Saved ✓';
+    }, 600);
+  });
+});
+
+// ---------- REMINDERS ----------
+function toggleRemEndDate(){
+  const repeat = document.getElementById('remRepeat').value;
+  document.getElementById('remEndDateWrap').style.display = repeat==='monthly' ? 'block' : 'none';
+}
+function addReminder(){
+  const title = document.getElementById('remTitle').value.trim();
+  const date = document.getElementById('remDate').value;
+  const repeat = document.getElementById('remRepeat').value;
+  const endDate = document.getElementById('remEndDate').value || null;
+  if(!title || !date){ alert('Please enter both a title and a date'); return; }
+
+  if(editingReminderId){
+    state.reminders = state.reminders.map(r=> r.id===editingReminderId
+      ? {...r, title, date, repeat, endDate: repeat==='monthly'? endDate : null}
+      : r);
+  } else {
+    state.reminders.push({id:uid(), title, date, repeat, endDate: repeat==='monthly'? endDate : null, closed:false});
+  }
+  persist('sankalp-reminders', JSON.stringify(state.reminders));
+  cancelEditReminder();
+  renderReminders();
+}
+function editReminder(id){
+  const r = state.reminders.find(x=>x.id===id);
+  if(!r) return;
+  editingReminderId = id;
+  document.getElementById('remTitle').value = r.title;
+  document.getElementById('remDate').value = r.date;
+  document.getElementById('remRepeat').value = r.repeat || 'once';
+  document.getElementById('remEndDate').value = r.endDate || '';
+  toggleRemEndDate();
+  document.getElementById('remFormTitle').innerHTML = document.getElementById('remFormTitle').innerHTML.replace('Add Reminder','Edit Reminder');
+  document.getElementById('reminderSubmitBtn').textContent = 'Save Changes';
+  document.getElementById('remCancelBtn').style.display = 'block';
+  switchTab('remind');
+  window.scrollTo({top:0, behavior:'smooth'});
+}
+function cancelEditReminder(){
+  editingReminderId = null;
+  document.getElementById('remTitle').value='';
+  document.getElementById('remDate').value='';
+  document.getElementById('remRepeat').value='once';
+  document.getElementById('remEndDate').value='';
+  toggleRemEndDate();
+  document.getElementById('remFormTitle').innerHTML = document.getElementById('remFormTitle').innerHTML.replace('Edit Reminder','Add Reminder');
+  document.getElementById('reminderSubmitBtn').textContent = 'Set Reminder';
+  document.getElementById('remCancelBtn').style.display = 'none';
+}
+function delReminder(id){
+  state.reminders = state.reminders.filter(r=>r.id!==id);
+  persist('sankalp-reminders', JSON.stringify(state.reminders));
+  if(editingReminderId===id) cancelEditReminder();
+  renderReminders();
+}
+function closeReminder(id, closed){
+  state.reminders = state.reminders.map(r=> r.id===id? {...r, closed}: r);
+  persist('sankalp-reminders', JSON.stringify(state.reminders));
+  renderReminders();
+}
+function daysUntil(dateStr){
+  const today = new Date(); today.setHours(0,0,0,0);
+  const target = new Date(dateStr); target.setHours(0,0,0,0);
+  return Math.round((target-today)/86400000);
+}
+// Returns the next occurrence Date for a reminder, or null if it has no more occurrences (closed/completed).
+function nextOccurrence(r){
+  const today = new Date(); today.setHours(0,0,0,0);
+  const base = new Date(r.date); base.setHours(0,0,0,0);
+  const repeat = r.repeat || 'once';
+
+  if(repeat === 'once') return base;
+
+  if(repeat === 'yearly'){
+    let next = new Date(base);
+    next.setFullYear(today.getFullYear());
+    next.setHours(0,0,0,0);
+    if(next < today) next.setFullYear(next.getFullYear()+1);
+    return next;
+  }
+
+  if(repeat === 'monthly'){
+    if(r.closed) return null;
+    let end = r.endDate ? new Date(r.endDate) : null;
+    if(end){ end.setHours(0,0,0,0); if(today > end) return null; }
+    let next = new Date(base);
+    while(next < today){ next.setMonth(next.getMonth()+1); }
+    if(end && next > end) return null;
+    return next;
+  }
+  return base;
+}
+function repeatLabel(repeat){
+  return repeat==='monthly' ? 'Monthly' : repeat==='yearly' ? 'Yearly' : 'One-time';
+}
+function renderReminders(){
+  const list = document.getElementById('remList');
+  const closedList = document.getElementById('remClosedList');
+  const closedTitle = document.getElementById('remClosedTitle');
+
+  const active = [];
+  const closed = [];
+  state.reminders.forEach(r=>{
+    const next = nextOccurrence(r);
+    if(next===null) closed.push(r); else active.push({r, next});
+  });
+  active.sort((a,b)=> a.next-b.next);
+
+  if(active.length===0){ list.innerHTML='<div class="empty">No reminders yet. Add a birthday, EMI date, or anything else.</div>'; }
+  else{
+    list.innerHTML = active.map(({r, next})=>{
+      const d = daysUntil(next);
+      let dayLabel = d===0? 'TODAY' : d<0 ? (Math.abs(d)+'d ago') : (d+'d');
+      const closeBtn = r.repeat==='monthly' ? `<button class="rem-action" onclick="closeReminder('${r.id}', true)">Close</button>` : '';
+      return `
+      <div class="reminder-card">
+        <div class="rem-days"><b>${dayLabel}</b>${d>0?'left':''}</div>
+        <div style="flex:1;">
+          <div class="rem-title">${escapeHtml(r.title)}</div>
+          <div class="rem-date">${formatDate(next)}</div>
+          <span class="rem-badge">${repeatLabel(r.repeat)}</span>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:6px; align-items:flex-end;">
+          <div style="display:flex; gap:6px;">
+            <button class="rem-action" onclick="editReminder('${r.id}')">Edit</button>
+            <button class="del-btn" onclick="delReminder('${r.id}')">✕</button>
+          </div>
+          ${closeBtn}
+        </div>
+      </div>`;
+    }).join('');
+  }
+
+  if(closed.length===0){ closedTitle.style.display='none'; closedList.style.display='none'; }
+  else{
+    closedTitle.style.display='flex'; closedList.style.display='block';
+    closedList.innerHTML = closed.map(r=>`
+      <div class="reminder-card">
+        <div style="flex:1;">
+          <div class="rem-title">${escapeHtml(r.title)}</div>
+          <div class="rem-date">${r.closed? 'Closed manually' : 'Ended '+formatDate(r.endDate)}</div>
+          <span class="rem-badge">${repeatLabel(r.repeat)}</span>
+        </div>
+        <button class="rem-action reopen" onclick="closeReminder('${r.id}', false)">Reopen</button>
+        <button class="del-btn" onclick="delReminder('${r.id}')">✕</button>
+      </div>`).join('');
+  }
+}
+
+// ---------- RESPONSIBILITIES ----------
+function addResp(){
+  const inp = document.getElementById('respInput');
+  const freq = document.getElementById('respFreq').value;
+  if(!inp.value.trim()) return;
+  state.resp.unshift({id:uid(), text:inp.value.trim(), freq, done:false});
+  persist('sankalp-resp', JSON.stringify(state.resp));
+  inp.value=''; renderResp();
+}
+function toggleResp(id){
+  state.resp = state.resp.map(i=> i.id===id? {...i, done:!i.done}: i);
+  persist('sankalp-resp', JSON.stringify(state.resp));
+  renderResp();
+}
+function delResp(id){
+  state.resp = state.resp.filter(i=>i.id!==id);
+  persist('sankalp-resp', JSON.stringify(state.resp));
+  renderResp();
+}
+function renderResp(){
+  const list = document.getElementById('respList');
+  if(state.resp.length===0){ list.innerHTML='<div class="empty">No responsibilities added yet. e.g. Buy vegetables, Refill cylinder.</div>'; return; }
+  list.innerHTML = state.resp.map(i=>`
+    <div class="list-item">
+      <div class="checkbox ${i.done?'done':''}" onclick="toggleResp('${i.id}')">${i.done?'✓':''}</div>
+      <div style="flex:1;">
+        <div class="item-text ${i.done?'done':''}">${escapeHtml(i.text)}</div>
+      </div>
+      <span class="freq-tag">${i.freq}</span>
+      <button class="del-btn" onclick="delResp('${i.id}')">✕</button>
+    </div>`).join('');
+}
+
+// ---------- AI GUIDE ----------
+async function sendAiMsg(){
+  const inp = document.getElementById('aiInput');
+  const msg = inp.value.trim();
+  if(!msg) return;
+  const chat = document.getElementById('aiChat');
+  chat.innerHTML += `<div class="ai-msg user">${escapeHtml(msg)}</div>`;
+  inp.value='';
+  const typingId = 'typing-'+uid();
+  chat.innerHTML += `<div class="typing" id="${typingId}">Thinking...</div>`;
+  chat.scrollTop = chat.scrollHeight;
+
+  const pendingTodo = state.todo.filter(t=>!t.done).map(t=>t.text);
+  const pendingResp = state.resp.filter(t=>!t.done).map(t=>t.text+' ('+t.freq+')');
+  const nearReminders = state.reminders.map(r=>({r, next:nextOccurrence(r)})).filter(x=> x.next && daysUntil(x.next)>=0 && daysUntil(x.next)<=14).map(x=>x.r.title+' in '+daysUntil(x.next)+' days');
+
+  const sysContext = `You are a warm, practical study time-management guide for a JEE dropper (a student repeating a year to prepare again). Reply in clear, simple English. Keep replies short, concrete, encouraging, and focused on saving the student's time and mental bandwidth. If relevant, factor in their pending tasks: ${JSON.stringify(pendingTodo)}, pending responsibilities: ${JSON.stringify(pendingResp)}, and upcoming reminders: ${JSON.stringify(nearReminders)}. Don't lecture; give a clear next step.`;
+
+  try{
+    const response = await fetch("https://api.anthropic.com/v1/messages", {
+      method:"POST",
+      headers:{"Content-Type":"application/json"},
+      body: JSON.stringify({
+        model:"claude-sonnet-4-6",
+        max_tokens:1000,
+        system: sysContext,
+        messages:[{role:"user", content: msg}]
+      })
+    });
+    const data = await response.json();
+    const text = (data.content||[]).map(b=>b.text||'').join('\n').trim() || "Sorry, I couldn't generate a reply. Please try again.";
+    document.getElementById(typingId)?.remove();
+    chat.innerHTML += `<div class="ai-msg bot">${escapeHtml(text)}</div>`;
+  }catch(e){
+    document.getElementById(typingId)?.remove();
+    chat.innerHTML += `<div class="ai-msg bot">Something went wrong connecting. Please try again in a moment.</div>`;
+  }
+  chat.scrollTop = chat.scrollHeight;
+}
+document.addEventListener('DOMContentLoaded', ()=>{
+  document.getElementById('aiInput').addEventListener('keydown', (e)=>{
+    if(e.key==='Enter') sendAiMsg();
+  });
+});
+
+// ---------- HELPERS ----------
+function escapeHtml(s){
+  return (s||'').replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+}
+function formatDate(d){
+  const dt = new Date(d);
+  return dt.toLocaleDateString('en-IN', {day:'2-digit', month:'short', year:'numeric'});
+}
+
+document.getElementById('moneyDate').valueAsDate = new Date();
+loadAll();
+
+if('serviceWorker' in navigator){
+  window.addEventListener('load', ()=>{
+    navigator.serviceWorker.register('sw.js').catch(e=>console.log('SW registration failed', e));
+  });
+}
+</script>
+</body>
+</html>
